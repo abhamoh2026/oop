@@ -1,0 +1,47 @@
+[
+    {
+        "type": "RegularMember",
+        "member_id": 1,
+        "name": "Asmaa Al_awadi",
+        "age": 21,
+        "months": 12
+    },
+    {
+        "type": "RegularMember",
+        "member_id": 2,
+        "name": "Mohammed Al_awadi",
+        "age": 15,
+        "months": 11
+    },
+    {
+        "type": "RegularMember",
+        "member_id": 3,
+        "name": "Amjad Al_awadi",
+        "age": 15,
+        "months": 5
+    },
+    {
+        "type": "VipMember",
+        "member_id": 4,
+        "name": "Abha Al_awdi",
+        "age": 20,
+        "months": 12,
+        "has_personal_trainer": true
+    },
+    {
+        "type": "VipMember",
+        "member_id": 6,
+        "name": "ِأسمهان العواضي",
+        "age": 25,
+        "months": 5,
+        "has_personal_trainer": true
+    },
+    {
+        "type": "VipMember",
+        "member_id": 7,
+        "name": "Wael Al_awd",
+        "age": 30,
+        "months": 12,
+        "has_personal_trainer": false
+    }
+]
